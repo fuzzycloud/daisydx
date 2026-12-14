@@ -1,0 +1,20 @@
+[package]
+name = "daisydx-demo"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[features]
+default = ["web"]
+web = ["dioxus/web", "daisydx/web", "dep:web-sys"]
+desktop = ["dioxus/desktop", "daisydx/desktop"]
+mobile = ["dioxus/mobile", "daisydx/mobile"]
+
+[dependencies]
+dioxus = { workspace = true, features = ["launch", "asset", "document", "router"] }
+daisydx = { path = "../crates/daisydx", default-features = false }
+
+# Dioxus 0.7.10 history accesses Window.location without enabling this web-sys
+# feature in minimal builds. Keep the workaround in the web app, not the library.
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+web-sys = { version = "0.3", optional = true, features = ["Location"] }

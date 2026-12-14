@@ -1,0 +1,15 @@
+{
+  "name": "daisydx-docs",
+  "private": true,
+  "scripts": {
+    "generate": "node scripts/generate-catalog.mjs",
+    "css": "tailwindcss -i demo/styles/tailwind.css -o demo/assets/output.css --minify",
+    "css:watch": "tailwindcss -i demo/styles/tailwind.css -o demo/assets/output.css --watch",
+    "check:docs": "node scripts/check-docs.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5",
+    "daisyui": "5.8.3"
+  }
+}

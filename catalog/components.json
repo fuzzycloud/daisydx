@@ -1,0 +1,1729 @@
+[
+  {
+    "slug": "accordion",
+    "name": "Accordion",
+    "category": "Data display",
+    "description": "Group native disclosures so opening one closes its siblings.",
+    "behavior": "Native details with a shared name provide exclusive expansion. Use a document-unique group name. Omit open for native state, or synchronize it in ontoggle. Older WebViews without details name support allow multiple items to stay open.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "collapse",
+    "variants": {},
+    "variant_enum": false,
+    "source": "navigation.rs",
+    "input_type": null,
+    "parts": [],
+    "manual_variants": {
+      "DisclosureStyle::Arrow": "collapse-arrow",
+      "DisclosureStyle::Plus": "collapse-plus"
+    }
+  },
+  {
+    "slug": "alert",
+    "name": "Alert",
+    "category": "Feedback",
+    "description": "Give an update a visible place in the interface.",
+    "behavior": "Defaults to role=status for polite updates. Use role=alert only for urgent announcements. Include meaningful text; color alone is insufficient.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "alert",
+    "variants": {
+      "Info": "alert-info",
+      "Success": "alert-success",
+      "Warning": "alert-warning",
+      "Error": "alert-error",
+      "Soft": "alert-soft",
+      "Outline": "alert-outline",
+      "Dash": "alert-dash",
+      "Vertical": "alert-vertical",
+      "Horizontal": "alert-horizontal"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [],
+    "defaults": {
+      "role": "status"
+    }
+  },
+  {
+    "slug": "aura",
+    "name": "Aura",
+    "category": "Layout",
+    "description": "Draw attention to one element with a luminous border.",
+    "behavior": "Supply one direct content element. Keep effects decorative and respect reduced motion in your application CSS.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "aura",
+    "variants": {
+      "Rainbow": "aura-rainbow",
+      "Holo": "aura-holo",
+      "Dual": "aura-dual",
+      "Silver": "aura-silver",
+      "Gold": "aura-gold",
+      "Glow": "aura-glow",
+      "Xs": "aura-xs",
+      "Sm": "aura-sm",
+      "Md": "aura-md",
+      "Lg": "aura-lg",
+      "Xl": "aura-xl"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "avatar",
+    "name": "Avatar",
+    "category": "Data display",
+    "description": "Frame a person or group with a compact visual identity.",
+    "behavior": "Provide useful image alternative text or a visible initials fallback. Online/offline decoration needs a textual explanation.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "avatar",
+    "variants": {
+      "Placeholder": "avatar-placeholder",
+      "Online": "avatar-online",
+      "Offline": "avatar-offline"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "AvatarGroup",
+        "tag": "div",
+        "base": "avatar-group",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "badge",
+    "name": "Badge",
+    "category": "Data display",
+    "description": "Attach a short status or category to your content.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "badge",
+    "variants": {
+      "Outline": "badge-outline",
+      "Dash": "badge-dash",
+      "Soft": "badge-soft",
+      "Primary": "badge-primary",
+      "Secondary": "badge-secondary",
+      "Accent": "badge-accent",
+      "Neutral": "badge-neutral",
+      "Info": "badge-info",
+      "Success": "badge-success",
+      "Warning": "badge-warning",
+      "Error": "badge-error",
+      "Ghost": "badge-ghost",
+      "Xs": "badge-xs",
+      "Sm": "badge-sm",
+      "Md": "badge-md",
+      "Lg": "badge-lg",
+      "Xl": "badge-xl"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "breadcrumbs",
+    "name": "Breadcrumbs",
+    "category": "Navigation",
+    "description": "Show the route back through a navigation hierarchy.",
+    "behavior": "Contains native navigation; add an accessible name and a native ol. Mark the current destination with aria-current=page.",
+    "kind": "composition",
+    "tag": "nav",
+    "base": "breadcrumbs",
+    "variants": {},
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "button",
+    "name": "Button",
+    "category": "Actions",
+    "description": "Start an action with a native, typed button.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "btn",
+    "variants": {},
+    "variant_enum": false,
+    "source": "button.rs",
+    "input_type": null,
+    "parts": [],
+    "manual_variants": {
+      "ButtonColor::Neutral": "btn-neutral",
+      "ButtonColor::Primary": "btn-primary",
+      "ButtonColor::Secondary": "btn-secondary",
+      "ButtonColor::Accent": "btn-accent",
+      "ButtonColor::Info": "btn-info",
+      "ButtonColor::Success": "btn-success",
+      "ButtonColor::Warning": "btn-warning",
+      "ButtonColor::Error": "btn-error",
+      "ButtonSize::Xs": "btn-xs",
+      "ButtonSize::Sm": "btn-sm",
+      "ButtonSize::Md": "btn-md",
+      "ButtonSize::Lg": "btn-lg",
+      "ButtonSize::Xl": "btn-xl",
+      "ButtonStyle::Outline": "btn-outline",
+      "ButtonStyle::Dash": "btn-dash",
+      "ButtonStyle::Soft": "btn-soft",
+      "ButtonStyle::Ghost": "btn-ghost",
+      "ButtonStyle::Link": "btn-link"
+    }
+  },
+  {
+    "slug": "calendar",
+    "name": "Calendar",
+    "category": "Forms",
+    "description": "Choose a date with a Rust-owned calendar and native buttons.",
+    "behavior": "Pure Rust date logic; no external calendar JavaScript. Controlled ISO month (YYYY-MM), optional selected ISO date and inclusive min/max bounds. Native day buttons support arrows, week Home/End, PageUp/PageDown, Enter/Space; focus movement requires a WebView feature. Dates use the proleptic Gregorian calendar, years 1\u20139999. Labels are English in this preview.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "calendar",
+    "variants": {},
+    "variant_enum": false,
+    "source": "calendar.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "card",
+    "name": "Card",
+    "category": "Data display",
+    "description": "Compose a title, content, and actions in one surface.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "card",
+    "variants": {},
+    "variant_enum": false,
+    "source": "card.rs",
+    "input_type": null,
+    "parts": [],
+    "manual_variants": {
+      "CardStyle::Border": "card-border",
+      "CardStyle::Dash": "card-dash"
+    }
+  },
+  {
+    "slug": "carousel",
+    "name": "Carousel",
+    "category": "Data display",
+    "description": "Browse a horizontal or vertical strip using native scrolling.",
+    "behavior": "Native scrolling and CSS scroll snap supply interaction. Add an accessible label and tabindex=0. There is no autoplay timer.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "carousel",
+    "variants": {
+      "Vertical": "carousel-vertical",
+      "Horizontal": "carousel-horizontal",
+      "Start": "carousel-start",
+      "Center": "carousel-center",
+      "End": "carousel-end"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "CarouselItem",
+        "tag": "div",
+        "base": "carousel-item",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "chat",
+    "name": "Chat",
+    "category": "Data display",
+    "description": "Arrange messages, attribution, and timestamps into a conversation.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "chat",
+    "variants": {
+      "Start": "chat-start",
+      "End": "chat-end"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "ChatImage",
+        "tag": "div",
+        "base": "chat-image",
+        "variants": {}
+      },
+      {
+        "name": "ChatHeader",
+        "tag": "div",
+        "base": "chat-header",
+        "variants": {}
+      },
+      {
+        "name": "ChatFooter",
+        "tag": "div",
+        "base": "chat-footer",
+        "variants": {}
+      },
+      {
+        "name": "ChatBubble",
+        "tag": "div",
+        "base": "chat-bubble",
+        "variants": {
+          "Primary": "chat-bubble-primary",
+          "Secondary": "chat-bubble-secondary",
+          "Accent": "chat-bubble-accent",
+          "Neutral": "chat-bubble-neutral",
+          "Info": "chat-bubble-info",
+          "Success": "chat-bubble-success",
+          "Warning": "chat-bubble-warning",
+          "Error": "chat-bubble-error"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "checkbox",
+    "name": "Checkbox",
+    "category": "Forms",
+    "description": "Make an independent native checkbox choice.",
+    "behavior": "Omit checked for native state; synchronize a supplied checked value in onchange. The mixed indeterminate property needs a WebView feature and a stable id. Associate a visible label.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "checkbox",
+    "variants": {
+      "Primary": "checkbox-primary",
+      "Secondary": "checkbox-secondary",
+      "Accent": "checkbox-accent",
+      "Neutral": "checkbox-neutral",
+      "Info": "checkbox-info",
+      "Success": "checkbox-success",
+      "Warning": "checkbox-warning",
+      "Error": "checkbox-error",
+      "Xs": "checkbox-xs",
+      "Sm": "checkbox-sm",
+      "Md": "checkbox-md",
+      "Lg": "checkbox-lg",
+      "Xl": "checkbox-xl"
+    },
+    "variant_enum": true,
+    "source": "controls.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "collapse",
+    "name": "Collapse",
+    "category": "Data display",
+    "description": "Reveal supporting content through native details and summary.",
+    "behavior": "Native details and summary own disclosure semantics. Omit open for uncontrolled state. ontoggle forwards the native ToggleEvent. Controlled state must be synchronized by the application.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "collapse",
+    "variants": {},
+    "variant_enum": false,
+    "source": "navigation.rs",
+    "input_type": null,
+    "parts": [],
+    "manual_variants": {
+      "DisclosureStyle::Arrow": "collapse-arrow",
+      "DisclosureStyle::Plus": "collapse-plus"
+    }
+  },
+  {
+    "slug": "countdown",
+    "name": "Countdown",
+    "category": "Feedback",
+    "description": "Display a changing number without imposing a timer.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "countdown",
+    "variants": {},
+    "variant_enum": false,
+    "source": "feedback.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "diff",
+    "name": "Diff",
+    "category": "Data display",
+    "description": "Compare two visual states with a draggable CSS split.",
+    "behavior": "The split uses a CSS resize handle. Supply equivalent descriptive text and image alternatives; the visual drag interaction is not a complete accessible comparison.",
+    "kind": "composition",
+    "tag": "figure",
+    "base": "diff",
+    "variants": {},
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "DiffBefore",
+        "tag": "div",
+        "base": "diff-item-1",
+        "variants": {}
+      },
+      {
+        "name": "DiffAfter",
+        "tag": "div",
+        "base": "diff-item-2",
+        "variants": {}
+      },
+      {
+        "name": "DiffResizer",
+        "tag": "div",
+        "base": "diff-resizer",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "divider",
+    "name": "Divider",
+    "category": "Layout",
+    "description": "Separate related sections, with an optional text label.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "divider",
+    "variants": {
+      "Horizontal": "divider-horizontal",
+      "Vertical": "divider-vertical",
+      "Neutral": "divider-neutral",
+      "Primary": "divider-primary",
+      "Secondary": "divider-secondary",
+      "Accent": "divider-accent",
+      "Success": "divider-success",
+      "Warning": "divider-warning",
+      "Info": "divider-info",
+      "Error": "divider-error",
+      "Start": "divider-start",
+      "End": "divider-end"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "dock",
+    "name": "Dock",
+    "category": "Navigation",
+    "description": "Keep a compact set of primary navigation destinations together.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "nav",
+    "base": "dock",
+    "variants": {
+      "Active": "dock-active",
+      "Xs": "dock-xs",
+      "Sm": "dock-sm",
+      "Md": "dock-md",
+      "Lg": "dock-lg",
+      "Xl": "dock-xl"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "DockLabel",
+        "tag": "span",
+        "base": "dock-label",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "drawer",
+    "name": "Drawer",
+    "category": "Layout",
+    "description": "Open a modal side panel with managed focus and Escape.",
+    "behavior": "Requires a WebView feature. Uses a native modal dialog with DaisyUI drawer markup. Escape and the labelled backdrop close it, Tab cycles inside, background is inert, and focus returns to the opener. Keep id stable and update open in onclose. Panel contents mount only while open.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "drawer",
+    "variants": {},
+    "variant_enum": false,
+    "source": "drawer.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "dropdown",
+    "name": "Dropdown",
+    "category": "Actions",
+    "description": "Reveal a small collection through native details and summary.",
+    "behavior": "Uses native details/summary, not an ARIA menu. Compose normal links or buttons. A WebView feature adds Escape dismissal and focus return; tab order remains native.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "dropdown",
+    "variants": {},
+    "variant_enum": false,
+    "source": "navigation.rs",
+    "input_type": null,
+    "parts": [],
+    "manual_variants": {
+      "DropdownPosition::Bottom": "dropdown-bottom",
+      "DropdownPosition::Top": "dropdown-top",
+      "DropdownPosition::Left": "dropdown-left",
+      "DropdownPosition::Right": "dropdown-right",
+      "DropdownPosition::End": "dropdown-end",
+      "DropdownPosition::Center": "dropdown-center"
+    }
+  },
+  {
+    "slug": "fab",
+    "name": "Fab",
+    "category": "Actions",
+    "description": "Keep secondary actions near a floating primary trigger.",
+    "behavior": "A CSS focus-within composition primitive. The first child must be keyboard-focusable with tabindex=0. Keep a visible trigger label. Override fixed positioning only for bounded previews; app code owns action semantics.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "fab",
+    "variants": {
+      "Flower": "fab-flower"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "fieldset",
+    "name": "Fieldset",
+    "category": "Forms",
+    "description": "Group related form fields under a native legend.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "fieldset",
+    "base": "fieldset",
+    "variants": {},
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "FieldsetLegend",
+        "tag": "legend",
+        "base": "fieldset-legend",
+        "variants": {}
+      },
+      {
+        "name": "FieldsetLabel",
+        "tag": "p",
+        "base": "fieldset-label",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "file-input",
+    "name": "FileInput",
+    "category": "Forms",
+    "description": "Choose local files through the platform file picker.",
+    "behavior": "Native file picker. It is intentionally uncontrolled and has no value prop. Use accept and multiple to constrain selection; onchange provides Dioxus form/file data. Never treat client filters as validation.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "file-input",
+    "variants": {
+      "Ghost": "file-input-ghost",
+      "Neutral": "file-input-neutral",
+      "Primary": "file-input-primary",
+      "Secondary": "file-input-secondary",
+      "Accent": "file-input-accent",
+      "Info": "file-input-info",
+      "Success": "file-input-success",
+      "Warning": "file-input-warning",
+      "Error": "file-input-error",
+      "Xs": "file-input-xs",
+      "Sm": "file-input-sm",
+      "Md": "file-input-md",
+      "Lg": "file-input-lg",
+      "Xl": "file-input-xl"
+    },
+    "variant_enum": true,
+    "source": "controls.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "filter",
+    "name": "Filter",
+    "category": "Forms",
+    "description": "Narrow a collection with native radio choices.",
+    "behavior": "Compose same-name radio inputs and a reset control. This form owns native reset behavior; application filtering remains yours.",
+    "kind": "composition",
+    "tag": "form",
+    "base": "filter",
+    "variants": {
+      "Reset": "filter-reset"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "footer",
+    "name": "Footer",
+    "category": "Layout",
+    "description": "Arrange secondary navigation and project information.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "footer",
+    "base": "footer",
+    "variants": {
+      "Center": "footer-center",
+      "Horizontal": "footer-horizontal",
+      "Vertical": "footer-vertical"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "FooterTitle",
+        "tag": "h3",
+        "base": "footer-title",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "hero",
+    "name": "Hero",
+    "category": "Layout",
+    "description": "Give the main message and action a shared canvas.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "hero",
+    "variants": {},
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "HeroContent",
+        "tag": "div",
+        "base": "hero-content",
+        "variants": {}
+      },
+      {
+        "name": "HeroOverlay",
+        "tag": "div",
+        "base": "hero-overlay",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "hover-3d",
+    "name": "Hover3d",
+    "category": "Layout",
+    "description": "Add a decorative tilt while preserving the content underneath.",
+    "behavior": "Adds the eight decorative pointer zones required by DaisyUI. Use a noninteractive direct child: zones cover parts of the content. Preserve access to any essential content outside this decorative effect.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "hover-3d",
+    "variants": {},
+    "variant_enum": false,
+    "source": "feedback.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "hover-gallery",
+    "name": "HoverGallery",
+    "category": "Data display",
+    "description": "Let pointer users preview a small visual collection.",
+    "behavior": "Pointer-only visual preview. Include useful image alternatives and expose essential content through a separate accessible list. Up to ten direct items are styled by DaisyUI.",
+    "kind": "composition",
+    "tag": "figure",
+    "base": "hover-gallery",
+    "variants": {},
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "indicator",
+    "name": "Indicator",
+    "category": "Layout",
+    "description": "Position a badge or other marker around related content.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "indicator",
+    "variants": {},
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "IndicatorItem",
+        "tag": "span",
+        "base": "indicator-item",
+        "variants": {
+          "Start": "indicator-start",
+          "Center": "indicator-center",
+          "End": "indicator-end",
+          "Top": "indicator-top",
+          "Middle": "indicator-middle",
+          "Bottom": "indicator-bottom"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "input",
+    "name": "Input",
+    "category": "Forms",
+    "description": "Use native text fields with typed styling and optional controlled state.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "input",
+    "variants": {},
+    "variant_enum": false,
+    "source": "input.rs",
+    "input_type": null,
+    "parts": [],
+    "manual_variants": {
+      "InputColor::Neutral": "input-neutral",
+      "InputColor::Primary": "input-primary",
+      "InputColor::Secondary": "input-secondary",
+      "InputColor::Accent": "input-accent",
+      "InputColor::Info": "input-info",
+      "InputColor::Success": "input-success",
+      "InputColor::Warning": "input-warning",
+      "InputColor::Error": "input-error",
+      "InputSize::Xs": "input-xs",
+      "InputSize::Sm": "input-sm",
+      "InputSize::Md": "input-md",
+      "InputSize::Lg": "input-lg",
+      "InputSize::Xl": "input-xl"
+    }
+  },
+  {
+    "slug": "join",
+    "name": "Join",
+    "category": "Layout",
+    "description": "Make adjacent controls read as a connected group.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "join",
+    "variants": {
+      "Vertical": "join-vertical",
+      "Horizontal": "join-horizontal"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "JoinItem",
+        "tag": "div",
+        "base": "join-item",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "kbd",
+    "name": "Kbd",
+    "category": "Data display",
+    "description": "Write a keyboard shortcut as a recognizable key cap.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "kbd",
+    "base": "kbd",
+    "variants": {
+      "Xs": "kbd-xs",
+      "Sm": "kbd-sm",
+      "Md": "kbd-md",
+      "Lg": "kbd-lg",
+      "Xl": "kbd-xl"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "label",
+    "name": "Label",
+    "category": "Forms",
+    "description": "Associate visible instructions with a native form control.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "label",
+    "base": "label",
+    "variants": {},
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "FloatingLabel",
+        "tag": "label",
+        "base": "floating-label",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "link",
+    "name": "Link",
+    "category": "Navigation",
+    "description": "Use a descriptive native anchor with DaisyUI styling.",
+    "behavior": "href is required. new_tab adds target=_blank and rel=noopener noreferrer. Use descriptive link text.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "link",
+    "variants": {
+      "Hover": "link-hover",
+      "Primary": "link-primary",
+      "Secondary": "link-secondary",
+      "Accent": "link-accent",
+      "Neutral": "link-neutral",
+      "Success": "link-success",
+      "Info": "link-info",
+      "Warning": "link-warning",
+      "Error": "link-error"
+    },
+    "variant_enum": true,
+    "source": "navigation.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "list",
+    "name": "List",
+    "category": "Data display",
+    "description": "Build aligned rows without hiding their native list semantics.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "ul",
+    "base": "list",
+    "variants": {
+      "ColGrow": "list-col-grow",
+      "ColWrap": "list-col-wrap"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "ListRow",
+        "tag": "li",
+        "base": "list-row",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "loading",
+    "name": "Loading",
+    "category": "Feedback",
+    "description": "Give ongoing work a named, animated status.",
+    "behavior": "A role=status wrapper provides a label; the animated shape is hidden from assistive technology. Parent owns when the status appears.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "loading",
+    "variants": {
+      "Spinner": "loading-spinner",
+      "Dots": "loading-dots",
+      "Ring": "loading-ring",
+      "Ball": "loading-ball",
+      "Bars": "loading-bars",
+      "Infinity": "loading-infinity",
+      "Xs": "loading-xs",
+      "Sm": "loading-sm",
+      "Md": "loading-md",
+      "Lg": "loading-lg",
+      "Xl": "loading-xl"
+    },
+    "variant_enum": true,
+    "source": "feedback.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "mask",
+    "name": "Mask",
+    "category": "Layout",
+    "description": "Crop content into a familiar geometric silhouette.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "mask",
+    "variants": {
+      "Half1": "mask-half-1",
+      "Half2": "mask-half-2",
+      "Squircle": "mask-squircle",
+      "Decagon": "mask-decagon",
+      "Diamond": "mask-diamond",
+      "Heart": "mask-heart",
+      "Hexagon": "mask-hexagon",
+      "Hexagon2": "mask-hexagon-2",
+      "Circle": "mask-circle",
+      "Pentagon": "mask-pentagon",
+      "Star": "mask-star",
+      "Star2": "mask-star-2",
+      "Triangle": "mask-triangle",
+      "Triangle2": "mask-triangle-2",
+      "Triangle3": "mask-triangle-3",
+      "Triangle4": "mask-triangle-4"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "megamenu",
+    "name": "Megamenu",
+    "category": "Navigation",
+    "description": "Group navigation links into native popover panels.",
+    "behavior": "Composition primitive using native popovers. Give each popover a unique id and each trigger a matching popovertarget. Browser-native Escape and light dismissal apply. Require a WebView with Popover API support and provide simpler navigation for narrow screens.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "megamenu",
+    "variants": {
+      "Wide": "megamenu-wide",
+      "Full": "megamenu-full",
+      "Vertical": "megamenu-vertical",
+      "Xs": "megamenu-xs",
+      "Sm": "megamenu-sm",
+      "Md": "megamenu-md",
+      "Lg": "megamenu-lg",
+      "Xl": "megamenu-xl"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "MegamenuContent",
+        "tag": "div",
+        "base": "",
+        "variants": {}
+      },
+      {
+        "name": "MegamenuIndicator",
+        "tag": "span",
+        "base": "megamenu-active",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "menu",
+    "name": "Menu",
+    "category": "Navigation",
+    "description": "Compose a vertical or horizontal list of real navigation links.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "ul",
+    "base": "menu",
+    "variants": {
+      "Active": "menu-active",
+      "Focus": "menu-focus",
+      "Disabled": "menu-disabled",
+      "Horizontal": "menu-horizontal",
+      "Paged": "menu-paged",
+      "Vertical": "menu-vertical",
+      "Xs": "menu-xs",
+      "Sm": "menu-sm",
+      "Md": "menu-md",
+      "Lg": "menu-lg",
+      "Xl": "menu-xl"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "MenuTitle",
+        "tag": "li",
+        "base": "menu-title",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "mockup-browser",
+    "name": "MockupBrowser",
+    "category": "Mockups",
+    "description": "Put an example inside a decorative browser frame.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "mockup-browser",
+    "variants": {},
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "MockupBrowserToolbar",
+        "tag": "div",
+        "base": "mockup-browser-toolbar",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "mockup-code",
+    "name": "MockupCode",
+    "category": "Mockups",
+    "description": "Present code with line prefixes in an editor-like frame.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "mockup-code",
+    "variants": {},
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "mockup-phone",
+    "name": "MockupPhone",
+    "category": "Mockups",
+    "description": "Frame an example at a phone-like aspect ratio.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "mockup-phone",
+    "variants": {},
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "MockupPhoneCamera",
+        "tag": "div",
+        "base": "mockup-phone-camera",
+        "variants": {}
+      },
+      {
+        "name": "MockupPhoneDisplay",
+        "tag": "div",
+        "base": "mockup-phone-display",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "mockup-window",
+    "name": "MockupWindow",
+    "category": "Mockups",
+    "description": "Show an example in a decorative desktop window.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "mockup-window",
+    "variants": {},
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "modal",
+    "name": "Modal",
+    "category": "Actions",
+    "description": "Open a native modal dialog with managed focus restoration.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "modal",
+    "variants": {},
+    "variant_enum": false,
+    "source": "modal.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "navbar",
+    "name": "Navbar",
+    "category": "Navigation",
+    "description": "Arrange navigation into start, center, and end regions.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "navbar",
+    "variants": {},
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "NavbarStart",
+        "tag": "div",
+        "base": "navbar-start",
+        "variants": {}
+      },
+      {
+        "name": "NavbarCenter",
+        "tag": "div",
+        "base": "navbar-center",
+        "variants": {}
+      },
+      {
+        "name": "NavbarEnd",
+        "tag": "div",
+        "base": "navbar-end",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "otp",
+    "name": "Otp",
+    "category": "Forms",
+    "description": "Enter a verification code with paste and platform autofill support.",
+    "behavior": "One native input supports full-code paste and one-time-code autofill. Length clamps to 4\u20138. inputmode suggests a numeric keyboard; a native pattern enforces ASCII digits. Your application verifies the code on the server.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "otp",
+    "variants": {
+      "Joined": "otp-joined",
+      "Xs": "otp-xs",
+      "Sm": "otp-sm",
+      "Md": "otp-md",
+      "Lg": "otp-lg",
+      "Xl": "otp-xl",
+      "Neutral": "otp-neutral",
+      "Primary": "otp-primary",
+      "Secondary": "otp-secondary",
+      "Accent": "otp-accent",
+      "Info": "otp-info",
+      "Success": "otp-success",
+      "Warning": "otp-warning",
+      "Error": "otp-error"
+    },
+    "variant_enum": true,
+    "source": "controls.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "pagination",
+    "name": "Pagination",
+    "category": "Navigation",
+    "description": "Choose a page from a bounded set of navigation controls.",
+    "behavior": "page is 1-based. Invalid page/count values normalize. Controls remain bounded for large totals. Parent updates page through onchange. Previous/Next are disabled at bounds, and the current page has aria-current=page.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "join",
+    "variants": {},
+    "variant_enum": false,
+    "source": "navigation.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "progress",
+    "name": "Progress",
+    "category": "Feedback",
+    "description": "Expose determinate or indeterminate work through native progress.",
+    "behavior": "Native progress; omit value for indeterminate state. Invalid maxima become 100, values clamp to the valid finite range. Supply an accessible label.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "progress",
+    "variants": {
+      "Primary": "progress-primary",
+      "Secondary": "progress-secondary",
+      "Accent": "progress-accent",
+      "Neutral": "progress-neutral",
+      "Info": "progress-info",
+      "Success": "progress-success",
+      "Warning": "progress-warning",
+      "Error": "progress-error"
+    },
+    "variant_enum": true,
+    "source": "feedback.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "radial-progress",
+    "name": "RadialProgress",
+    "category": "Feedback",
+    "description": "Present a bounded percentage as a labelled ring.",
+    "behavior": "Nonfinite values become zero; percentages clamp to 0\u2013100. Exposes role=progressbar and aria-valuenow. Size and thickness accept application CSS lengths.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "radial-progress",
+    "variants": {},
+    "variant_enum": false,
+    "source": "feedback.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "radio",
+    "name": "Radio",
+    "category": "Forms",
+    "description": "Choose one value from a named native radio group.",
+    "behavior": "Share a name within a group, use a fieldset/legend, and use different names for independent groups. Omit checked for native state.",
+    "kind": "control",
+    "tag": "div",
+    "base": "radio",
+    "variants": {
+      "Primary": "radio-primary",
+      "Secondary": "radio-secondary",
+      "Accent": "radio-accent",
+      "Neutral": "radio-neutral",
+      "Info": "radio-info",
+      "Success": "radio-success",
+      "Warning": "radio-warning",
+      "Error": "radio-error",
+      "Xs": "radio-xs",
+      "Sm": "radio-sm",
+      "Md": "radio-md",
+      "Lg": "radio-lg",
+      "Xl": "radio-xl"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": "radio",
+    "parts": []
+  },
+  {
+    "slug": "range",
+    "name": "Range",
+    "category": "Forms",
+    "description": "Pick a numeric value with the platform's native slider.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "control",
+    "tag": "div",
+    "base": "range",
+    "variants": {
+      "Primary": "range-primary",
+      "Secondary": "range-secondary",
+      "Accent": "range-accent",
+      "Neutral": "range-neutral",
+      "Success": "range-success",
+      "Warning": "range-warning",
+      "Info": "range-info",
+      "Error": "range-error",
+      "Xs": "range-xs",
+      "Sm": "range-sm",
+      "Md": "range-md",
+      "Lg": "range-lg",
+      "Xl": "range-xl",
+      "Vertical": "range-vertical"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": "range",
+    "parts": []
+  },
+  {
+    "slug": "rating",
+    "name": "Rating",
+    "category": "Forms",
+    "description": "Choose a rating through a labelled native radio group.",
+    "behavior": "Native radio group with visible legend and per-choice accessible names. Parent owns a supplied value. max clamps to 1\u201310. Disabled and read-only states block changes; arrow keys follow native radio behavior.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "rating",
+    "variants": {
+      "Xs": "rating-xs",
+      "Sm": "rating-sm",
+      "Md": "rating-md",
+      "Lg": "rating-lg",
+      "Xl": "rating-xl"
+    },
+    "variant_enum": true,
+    "source": "controls.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "select",
+    "name": "Select",
+    "category": "Forms",
+    "description": "Choose an option using the platform's native select control.",
+    "behavior": "Native options and optgroups remain composable. A supplied value is reapplied after options change through the WebView adapter. Omit value for uncontrolled selection. Use a visible label.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "select",
+    "variants": {
+      "Ghost": "select-ghost",
+      "Neutral": "select-neutral",
+      "Primary": "select-primary",
+      "Secondary": "select-secondary",
+      "Accent": "select-accent",
+      "Info": "select-info",
+      "Success": "select-success",
+      "Warning": "select-warning",
+      "Error": "select-error",
+      "Xs": "select-xs",
+      "Sm": "select-sm",
+      "Md": "select-md",
+      "Lg": "select-lg",
+      "Xl": "select-xl"
+    },
+    "variant_enum": true,
+    "source": "controls.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "skeleton",
+    "name": "Skeleton",
+    "category": "Feedback",
+    "description": "Reserve space with decorative loading placeholders.",
+    "behavior": "Decorative placeholder. Give the surrounding region aria-busy and a separate textual loading status.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "skeleton",
+    "variants": {
+      "Text": "skeleton-text"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [],
+    "defaults": {
+      "aria-hidden": "true"
+    }
+  },
+  {
+    "slug": "stack",
+    "name": "Stack",
+    "category": "Layout",
+    "description": "Layer a small set of surfaces to suggest a collection.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "stack",
+    "variants": {
+      "Bottom": "stack-bottom",
+      "Top": "stack-top",
+      "Start": "stack-start",
+      "End": "stack-end"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "stat",
+    "name": "Stats",
+    "category": "Data display",
+    "description": "Compose a metric, its label, and supporting context.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "stats",
+    "variants": {
+      "Horizontal": "stats-horizontal",
+      "Vertical": "stats-vertical"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "Stat",
+        "tag": "div",
+        "base": "stat",
+        "variants": {}
+      },
+      {
+        "name": "StatTitle",
+        "tag": "div",
+        "base": "stat-title",
+        "variants": {}
+      },
+      {
+        "name": "StatValue",
+        "tag": "div",
+        "base": "stat-value",
+        "variants": {}
+      },
+      {
+        "name": "StatDescription",
+        "tag": "div",
+        "base": "stat-desc",
+        "variants": {}
+      },
+      {
+        "name": "StatFigure",
+        "tag": "div",
+        "base": "stat-figure",
+        "variants": {}
+      },
+      {
+        "name": "StatActions",
+        "tag": "div",
+        "base": "stat-actions",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "status",
+    "name": "Status",
+    "category": "Feedback",
+    "description": "Pair a small colored indicator with a textual status.",
+    "behavior": "The dot is hidden from assistive technology and accompanied by label text. Never rely on color alone.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "status",
+    "variants": {
+      "Primary": "status-primary",
+      "Secondary": "status-secondary",
+      "Accent": "status-accent",
+      "Neutral": "status-neutral",
+      "Info": "status-info",
+      "Success": "status-success",
+      "Warning": "status-warning",
+      "Error": "status-error",
+      "Xs": "status-xs",
+      "Sm": "status-sm",
+      "Md": "status-md",
+      "Lg": "status-lg",
+      "Xl": "status-xl"
+    },
+    "variant_enum": true,
+    "source": "feedback.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "steps",
+    "name": "Steps",
+    "category": "Navigation",
+    "description": "Describe a sequence of named stages in a process.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "ul",
+    "base": "steps",
+    "variants": {
+      "Horizontal": "steps-horizontal",
+      "Vertical": "steps-vertical"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "Step",
+        "tag": "li",
+        "base": "step",
+        "variants": {
+          "Neutral": "step-neutral",
+          "Primary": "step-primary",
+          "Secondary": "step-secondary",
+          "Accent": "step-accent",
+          "Info": "step-info",
+          "Success": "step-success",
+          "Warning": "step-warning",
+          "Error": "step-error"
+        }
+      },
+      {
+        "name": "StepIcon",
+        "tag": "span",
+        "base": "step-icon",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "swap",
+    "name": "Swap",
+    "category": "Actions",
+    "description": "Switch between two visuals using a native checkbox.",
+    "behavior": "A native checkbox owns or reflects checked state. label names the action; both visual faces are hidden from assistive technology. Update supplied checked in onchange.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "swap",
+    "variants": {
+      "On": "swap-on",
+      "Indeterminate": "swap-indeterminate",
+      "Off": "swap-off",
+      "Rotate": "swap-rotate",
+      "Flip": "swap-flip"
+    },
+    "variant_enum": true,
+    "source": "controls.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "tab",
+    "name": "Tabs",
+    "category": "Navigation",
+    "description": "Switch linked panels with managed keyboard navigation.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "tabs",
+    "variants": {},
+    "variant_enum": false,
+    "source": "tabs.rs",
+    "input_type": null,
+    "parts": [],
+    "manual_variants": {
+      "TabsStyle::Border": "tabs-border",
+      "TabsStyle::Box": "tabs-box",
+      "TabsStyle::Lift": "tabs-lift"
+    }
+  },
+  {
+    "slug": "table",
+    "name": "Table",
+    "category": "Data display",
+    "description": "Present structured data with real table semantics.",
+    "behavior": "Renders a native table. Include a caption and scoped headers. Wrap in an overflow container on narrow screens.",
+    "kind": "composition",
+    "tag": "table",
+    "base": "table",
+    "variants": {
+      "PinRows": "table-pin-rows",
+      "PinCols": "table-pin-cols",
+      "Zebra": "table-zebra",
+      "Xs": "table-xs",
+      "Sm": "table-sm",
+      "Md": "table-md",
+      "Lg": "table-lg",
+      "Xl": "table-xl"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "text-rotate",
+    "name": "TextRotate",
+    "category": "Data display",
+    "description": "Cycle a short list of phrases with a complete accessible label.",
+    "behavior": "At most six lines render; a complete accessible label is required. DaisyUI animation pauses on hover. Respect reduced motion by disabling animation in application CSS; the demo does so.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "text-rotate",
+    "variants": {},
+    "variant_enum": false,
+    "source": "feedback.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "textarea",
+    "name": "Textarea",
+    "category": "Forms",
+    "description": "Write multiple lines in a native text field.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "textarea",
+    "variants": {
+      "Ghost": "textarea-ghost",
+      "Neutral": "textarea-neutral",
+      "Primary": "textarea-primary",
+      "Secondary": "textarea-secondary",
+      "Accent": "textarea-accent",
+      "Info": "textarea-info",
+      "Success": "textarea-success",
+      "Warning": "textarea-warning",
+      "Error": "textarea-error",
+      "Xs": "textarea-xs",
+      "Sm": "textarea-sm",
+      "Md": "textarea-md",
+      "Lg": "textarea-lg",
+      "Xl": "textarea-xl"
+    },
+    "variant_enum": true,
+    "source": "controls.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "theme-controller",
+    "name": "ThemeController",
+    "category": "Actions",
+    "description": "Select a CSS theme with a native checkbox.",
+    "behavior": "Its checked value chooses a theme through CSS. Generate that theme in your DaisyUI build. Keep theme selection global and use one controller at a time.",
+    "kind": "control",
+    "tag": "div",
+    "base": "theme-controller",
+    "variants": {},
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": "checkbox",
+    "parts": []
+  },
+  {
+    "slug": "timeline",
+    "name": "Timeline",
+    "category": "Data display",
+    "description": "Lay out a chronological sequence with labelled events.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "composition",
+    "tag": "ul",
+    "base": "timeline",
+    "variants": {
+      "Compact": "timeline-compact",
+      "Vertical": "timeline-vertical",
+      "SnapIcon": "timeline-snap-icon",
+      "Horizontal": "timeline-horizontal"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "TimelineStart",
+        "tag": "div",
+        "base": "timeline-start",
+        "variants": {}
+      },
+      {
+        "name": "TimelineMiddle",
+        "tag": "div",
+        "base": "timeline-middle",
+        "variants": {}
+      },
+      {
+        "name": "TimelineEnd",
+        "tag": "div",
+        "base": "timeline-end",
+        "variants": {}
+      }
+    ]
+  },
+  {
+    "slug": "toast",
+    "name": "Toast",
+    "category": "Feedback",
+    "description": "Position application-owned messages without imposing dismissal timers.",
+    "behavior": "Only positioning and composition are provided. Parent owns lifetime, queueing, and dismissal. Compose Alert children and give users time to read messages. Keep fixed toasts out of the docs viewport using preview classes.",
+    "kind": "composition",
+    "tag": "div",
+    "base": "toast",
+    "variants": {
+      "Start": "toast-start",
+      "Center": "toast-center",
+      "End": "toast-end",
+      "Bottom": "toast-bottom",
+      "Middle": "toast-middle",
+      "Top": "toast-top"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "toggle",
+    "name": "Toggle",
+    "category": "Forms",
+    "description": "Use a native checkbox styled as a switch.",
+    "behavior": "Compose semantic native content and use typed variants for DaisyUI styling. Additional class utilities are scanned from your app. Application code owns state and behavior beyond native HTML.",
+    "kind": "control",
+    "tag": "div",
+    "base": "toggle",
+    "variants": {
+      "Primary": "toggle-primary",
+      "Secondary": "toggle-secondary",
+      "Accent": "toggle-accent",
+      "Neutral": "toggle-neutral",
+      "Success": "toggle-success",
+      "Warning": "toggle-warning",
+      "Info": "toggle-info",
+      "Error": "toggle-error",
+      "Xs": "toggle-xs",
+      "Sm": "toggle-sm",
+      "Md": "toggle-md",
+      "Lg": "toggle-lg",
+      "Xl": "toggle-xl"
+    },
+    "variant_enum": true,
+    "source": "generated.rs",
+    "input_type": "checkbox",
+    "parts": []
+  },
+  {
+    "slug": "tooltip",
+    "name": "Tooltip",
+    "category": "Feedback",
+    "description": "Add supplementary text to a keyboard-focusable trigger.",
+    "behavior": "Supplementary text only. Supply a keyboard-focusable trigger and a stable unique id. The trigger should reference that id with aria-describedby. Escape hides the tooltip until pointer or focus leaves. Put essential instructions in visible content.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "tooltip",
+    "variants": {
+      "Open": "tooltip-open",
+      "Top": "tooltip-top",
+      "Bottom": "tooltip-bottom",
+      "Start": "tooltip-start",
+      "Center": "tooltip-center",
+      "End": "tooltip-end",
+      "Left": "tooltip-left",
+      "Right": "tooltip-right",
+      "Primary": "tooltip-primary",
+      "Secondary": "tooltip-secondary",
+      "Accent": "tooltip-accent",
+      "Info": "tooltip-info",
+      "Success": "tooltip-success",
+      "Warning": "tooltip-warning",
+      "Error": "tooltip-error"
+    },
+    "variant_enum": true,
+    "source": "feedback.rs",
+    "input_type": null,
+    "parts": []
+  },
+  {
+    "slug": "validator",
+    "name": "Validator",
+    "category": "Forms",
+    "description": "Connect native validity styling to a visible explanation.",
+    "behavior": "Uses native constraints and a ValidatorHint associated through aria-describedby. It does not replace server validation. A visible label is always required.",
+    "kind": "custom",
+    "tag": "div",
+    "base": "validator",
+    "variants": {},
+    "variant_enum": false,
+    "source": "controls.rs",
+    "input_type": null,
+    "parts": [
+      {
+        "name": "ValidatorHint",
+        "tag": "p",
+        "base": "validator-hint",
+        "variants": {}
+      }
+    ]
+  }
+]

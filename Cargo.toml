@@ -1,0 +1,16 @@
+[workspace]
+members = ["crates/daisydx", "demo"]
+default-members = ["crates/daisydx"]
+resolver = "2"
+
+[workspace.dependencies]
+dioxus = { version = "=0.7.10", default-features = false, features = ["macro", "html", "signals", "hooks"] }
+
+[profile.wasm-dev]
+inherits = "dev"
+opt-level = 1
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The ideas, tools, and people behind DaisyDx, typed DaisyUI components for Dioxus.">
+  <title>DaisyDx — Colophon</title>
+  <style>
+    :root { color-scheme: light dark; font-family: "Trebuchet MS", "DejaVu Sans", sans-serif; }
+    body { max-width: 44rem; margin: 5rem auto; padding: 0 1.5rem; line-height: 1.8; background: #f2f7fc; color: #17395e; }
+    h1 { font-size: 3rem; letter-spacing: -.06em; line-height: 1.1; } h2 { margin-top: 2rem; }
+    a { color: inherit; text-underline-offset: .2em; } a:focus-visible { outline: 3px solid #b57500; outline-offset: 4px; }
+    .flower { font-size: 4rem; color: #8d6200; } footer { border-top: 1px solid #ccdae7; margin-top: 3rem; padding-top: 1rem; }
+    @media(prefers-color-scheme: dark) { body { background: #15283b; color: #e0edfa; } }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="flower" aria-hidden="true">✿</span>
+    <h1>A note on DaisyDx.</h1>
+    <p>DaisyDx brings DaisyUI's component vocabulary to Dioxus through typed Rust props, composable children, and native HTML behavior. It is an independent project inspired by the scope and care of <a href="https://github.com/fuzzycloud/tailyew">TailYew</a>.</p>
+    <h2>People and origins</h2>
+    <p>With credit to <a href="https://fuzzycloud.in/">Fuzzy Cloud</a> and <a href="https://kunjan.in/">Kunjan Dalal</a>, whose TailYew work provides the reference for this project. Final DaisyDx ownership and release licensing will be confirmed before publication.</p>
+    <h2>The tools</h2>
+    <p><a href="https://dioxuslabs.com/">Dioxus</a> provides the component model and renderers. <a href="https://daisyui.com/">DaisyUI</a> provides component styles and themes, built with <a href="https://tailwindcss.com/">Tailwind CSS</a>. Rust supplies the types; native HTML supplies the form and dialog semantics.</p>
+    <h2>Design choices</h2>
+    <p>A blue workbench, a yellow flower, and working examples keep the documentation close to its subject. Examples are compiled as part of the app and displayed from their actual source files. The type stack uses locally available fonts. No TailYew illustrations, icons, generated bundles, or Rust source are copied.</p>
+    <p>The collection spans all 68 DaisyUI 5.8.3 families, from composition primitives to managed dialogs, native forms, and a calendar written in Rust. Every family has a compiled example and an individual reference page. Coverage describes the documented API, not parity with every upstream behavior or platform.</p>
+    <p>Web, desktop, and mobile are the intended HTML/WebView targets, with platform testing tracked separately. The library installs no renderer by default. Calendar date logic is shared Rust and requires no external calendar JavaScript.</p>
+  </main>
+  <footer>Made to be read without JavaScript. Use your browser's Back action to return to the component collection.</footer>
+</body>
+</html>

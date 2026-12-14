@@ -1,0 +1,21 @@
+[package]
+name = "daisydx"
+version = "0.1.0"
+edition = "2024"
+description = "Typed, composable DaisyUI components for Dioxus"
+publish = false
+
+[features]
+default = []
+# These select DaisyDx behavior, not an application renderer. The consuming
+# application enables dioxus/web, dioxus/desktop, or dioxus/mobile itself.
+web = ["webview"]
+desktop = ["webview"]
+mobile = ["webview"]
+webview = ["dioxus/document"]
+
+[dependencies]
+dioxus.workspace = true
+
+[dev-dependencies]
+dioxus-ssr = "=0.7.10"

@@ -1,0 +1,7 @@
+.aider*
+/target/
+/node_modules/
+/.serena/
+/.code-review-graph/
+/demo/assets/output.css
+/HANDOFF.tmp.md
