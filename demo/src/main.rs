@@ -140,6 +140,13 @@ fn Shell() -> Element {
                 main { id: "main", tabindex: -1,
                     Outlet::<Route> {}
                     footer { class: "docs-footer",
+                        p {
+                            a { href: "https://github.com/fuzzycloud/daisydx", "Source on GitHub" }
+                            " / "
+                            a { href: "https://github.com/fuzzycloud/daisydx/issues", "Report an issue" }
+                            " / "
+                            a { href: "https://github.com/fuzzycloud/daisydx/actions/workflows/ci.yml", "Build status" }
+                        }
                         p { "DaisyDx grows from the ideas in ", a { href: "https://github.com/fuzzycloud/tailyew", "TailYew" }, ". Built with Dioxus, DaisyUI, and Tailwind CSS." }
                         a { href: asset!("/assets/colophon.html"), "Colophon & credits" }
                     }
@@ -321,7 +328,7 @@ fn Platforms() -> Element {
             CodeBlock { source: "cd demo\nrtk dx serve --desktop\n# Or, with the appropriate SDK/device:\nrtk dx serve --android\nrtk dx serve --ios".to_string() }
             p { "Your renderer installs its operating-system dependencies and SDKs. DaisyDx does not install alternate renderers or SDKs. Generate and bundle your CSS for every platform." }
             h2 { "Preview status" }
-            p { "The catalog covers all 68 DaisyUI 5.8.3 families at the documented API level. Some families are composition primitives where your app owns behavior. Release licensing, final ownership, registry publication, canonical URLs, and deployment remain undecided. Nothing has been published." }
+            p { "The catalog covers all 68 DaisyUI 5.8.3 families at the documented API level. Some families are composition primitives where your app owns behavior. The source and CI workflow are on GitHub. Release licensing, final ownership, crate publication, and a hosted documentation site remain pending." }
         }
     }
 }

@@ -1,5 +1,16 @@
 {
   "name": "daisydx-docs",
+  "version": "0.1.0",
+  "description": "Interactive documentation for typed DaisyUI components in Dioxus",
+  "homepage": "https://github.com/fuzzycloud/daisydx#documentation-and-local-development",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fuzzycloud/daisydx.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fuzzycloud/daisydx/issues"
+  },
+  "keywords": ["rust", "dioxus", "daisyui", "tailwindcss", "components"],
   "private": true,
   "scripts": {
     "generate": "node scripts/generate-catalog.mjs",

@@ -1,5 +1,7 @@
 # DaisyDx
 
+[![Checks](https://github.com/fuzzycloud/daisydx/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/fuzzycloud/daisydx/actions/workflows/ci.yml)
+
 Typed DaisyUI components for Dioxus, with a complete **68-family catalog**, live
 examples, and individual documentation pages. Independent of
 [TailYew](https://github.com/fuzzycloud/tailyew), which inspired the project.
@@ -7,6 +9,15 @@ examples, and individual documentation pages. Independent of
 This is a development preview. Coverage means the documented DaisyDx API for
 each DaisyUI 5.8.3 family; it does not mean every upstream variant, interaction,
 or platform has identical behavior. The crate is not published.
+
+- [Source repository](https://github.com/fuzzycloud/daisydx)
+- [Documentation and local preview](#documentation-and-local-development)
+- [Report a bug or request a component improvement](https://github.com/fuzzycloud/daisydx/issues)
+- [Build and test results](https://github.com/fuzzycloud/daisydx/actions/workflows/ci.yml)
+- [Platform validation status](docs/STATUS.md)
+
+The documentation site currently runs from this repository. See the local setup
+below; a public hosted documentation URL has not been configured yet.
 
 ## Choose your platform
 

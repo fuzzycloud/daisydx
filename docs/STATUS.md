@@ -2,7 +2,8 @@
 
 Updated December 14, 2026. The five-family prototype has expanded into a
 68-family DaisyUI 5.8.3 development catalog. This file and README describe the
-current implementation.
+current implementation. Source and CI are available at
+[fuzzycloud/daisydx](https://github.com/fuzzycloud/daisydx).
 
 ## Implemented
 
@@ -87,7 +88,8 @@ its debug APK still assembles successfully.
 The browser check is parameterized with TARGET_URL and ran against both the
 debug and release HTTP servers. CI currently runs Rust checks and builds the
 production web docs; the temporary browser script and device checks are not CI
-coverage. Nothing has been deployed or published.
+coverage. The source and CI workflow are pushed to GitHub; crate publication
+and public documentation-site deployment remain pending.
 
 ## Remaining release work
 
@@ -99,7 +101,7 @@ coverage. Nothing has been deployed or published.
    API; decorative HoverGallery, Hover3d, Diff, Fab and other composition
    primitives leave important behavior and accessible alternatives to consumers.
    Calendar localization, Monday-first weeks, and ranges are future enhancements.
-3. Confirm crate/repository availability, final ownership wording, release
+3. Confirm crate availability, final ownership wording, release
    licensing, transitive dependency notices, and registry-friendly CSS source
    distribution. Both packages intentionally remain publish=false.
 4. Choose public hosting and canonical metadata, verify deployment base paths,
