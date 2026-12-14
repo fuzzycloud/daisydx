@@ -5,7 +5,8 @@ resolver = "2"
 
 [workspace.package]
 repository = "https://github.com/fuzzycloud/daisydx"
-documentation = "https://github.com/fuzzycloud/daisydx#documentation-and-local-development"
+homepage = "https://fuzzycloud.github.io/daisydx/"
+documentation = "https://fuzzycloud.github.io/daisydx/"
 readme = "README.md"
 
 [workspace.dependencies]

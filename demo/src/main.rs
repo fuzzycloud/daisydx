@@ -328,7 +328,7 @@ fn Platforms() -> Element {
             CodeBlock { source: "cd demo\nrtk dx serve --desktop\n# Or, with the appropriate SDK/device:\nrtk dx serve --android\nrtk dx serve --ios".to_string() }
             p { "Your renderer installs its operating-system dependencies and SDKs. DaisyDx does not install alternate renderers or SDKs. Generate and bundle your CSS for every platform." }
             h2 { "Preview status" }
-            p { "The catalog covers all 68 DaisyUI 5.8.3 families at the documented API level. Some families are composition primitives where your app owns behavior. The source and CI workflow are on GitHub. Release licensing, final ownership, crate publication, and a hosted documentation site remain pending." }
+            p { "The catalog covers all 68 DaisyUI 5.8.3 families at the documented API level. Some families are composition primitives where your app owns behavior. The source and CI workflow are on GitHub, and documentation deployment is managed by GitHub Pages. Release licensing, final ownership, and crate publication remain pending." }
         }
     }
 }

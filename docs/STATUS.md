@@ -4,6 +4,9 @@ Updated December 14, 2026. The five-family prototype has expanded into a
 68-family DaisyUI 5.8.3 development catalog. This file and README describe the
 current implementation. Source and CI are available at
 [fuzzycloud/daisydx](https://github.com/fuzzycloud/daisydx).
+Production documentation is configured at
+[fuzzycloud.github.io/daisydx](https://fuzzycloud.github.io/daisydx/), using the
+same tested-artifact Pages deployment pattern as TailYew.
 
 ## Implemented
 
@@ -36,7 +39,7 @@ current implementation. Source and CI are available at
 | Core without adapter | 17 Rust tests with no default features | HTML renderer behavior beyond SSR needs its own integration checks |
 | All adapter features | 19 Rust tests | Enabling a feature is not a device compatibility claim |
 | Web debug | Full build and Chromium interaction suite | Firefox/Safari/assistive technology testing pending |
-| Web production | Optimized bundle and the same complete browser suite | Public hosting and base-path deployment pending |
+| Web production | Optimized bundle and complete browser suite, including /daisydx/ hosting | Cross-browser and assistive-technology checks pending |
 | Linux desktop | DX bundle build and 15-second startup smoke run without startup errors | Full WebView interaction/accessibility suite pending |
 | Android x86_64 | Normal DX Android build and debug APK assembly; API 36.1 emulator startup/rendering, real touch theme toggle and routed catalog navigation | Full control/focus/keyboard suite, ARM and physical devices pending |
 | iOS / macOS / Windows | Platform features and shared code are present | Not built or run in this environment |
@@ -87,9 +90,15 @@ its debug APK still assembles successfully.
 
 The browser check is parameterized with TARGET_URL and ran against both the
 debug and release HTTP servers. CI currently runs Rust checks and builds the
-production web docs; the temporary browser script and device checks are not CI
-coverage. The source and CI workflow are pushed to GitHub; crate publication
-and public documentation-site deployment remain pending.
+production web docs, then publishes passing main builds through a separate
+GitHub Pages deployment job. Pull requests do not deploy. The temporary browser
+script and device checks are not CI coverage. Crate publication remains pending.
+
+The production build uses `--base-path daisydx`. Finalization verifies bootstrap
+asset paths and bundled WASM/CSS, adds canonical/structured metadata, publishes
+the static colophon at `/daisydx/colophon/`, and includes dependency notices,
+robots.txt and a sitemap. The Pages-style browser check also verifies assets,
+all component routes, direct-link reload, and the JavaScript-disabled colophon.
 
 ## Remaining release work
 
@@ -104,8 +113,6 @@ and public documentation-site deployment remain pending.
 3. Confirm crate availability, final ownership wording, release
    licensing, transitive dependency notices, and registry-friendly CSS source
    distribution. Both packages intentionally remain publish=false.
-4. Choose public hosting and canonical metadata, verify deployment base paths,
-   and publish only after the release decisions are made.
 
 TailYew remains a behavioral/project reference. Its Rust source license is
 unverified; no Rust source, generated bundles, or artwork were copied. The

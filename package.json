@@ -2,7 +2,7 @@
   "name": "daisydx-docs",
   "version": "0.1.0",
   "description": "Interactive documentation for typed DaisyUI components in Dioxus",
-  "homepage": "https://github.com/fuzzycloud/daisydx#documentation-and-local-development",
+  "homepage": "https://fuzzycloud.github.io/daisydx/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/fuzzycloud/daisydx.git"
@@ -16,6 +16,9 @@
     "generate": "node scripts/generate-catalog.mjs",
     "css": "tailwindcss -i demo/styles/tailwind.css -o demo/assets/output.css --minify",
     "css:watch": "tailwindcss -i demo/styles/tailwind.css -o demo/assets/output.css --watch",
+    "build:docs": "npm run css && npm run build:docs:wasm && npm run finalize:docs",
+    "build:docs:wasm": "cd demo && dx build --web --release --locked --package daisydx-demo --base-path daisydx",
+    "finalize:docs": "node scripts/finalize-docs.mjs",
     "check:docs": "node scripts/check-docs.mjs"
   },
   "devDependencies": {

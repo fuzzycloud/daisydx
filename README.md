@@ -11,13 +11,15 @@ each DaisyUI 5.8.3 family; it does not mean every upstream variant, interaction,
 or platform has identical behavior. The crate is not published.
 
 - [Source repository](https://github.com/fuzzycloud/daisydx)
-- [Documentation and local preview](#documentation-and-local-development)
+- [Live documentation and component catalog](https://fuzzycloud.github.io/daisydx/)
+- [Local development guide](#documentation-and-local-development)
 - [Report a bug or request a component improvement](https://github.com/fuzzycloud/daisydx/issues)
 - [Build and test results](https://github.com/fuzzycloud/daisydx/actions/workflows/ci.yml)
 - [Platform validation status](docs/STATUS.md)
 
-The documentation site currently runs from this repository. See the local setup
-below; a public hosted documentation URL has not been configured yet.
+The documentation is published through GitHub Pages at
+[fuzzycloud.github.io/daisydx](https://fuzzycloud.github.io/daisydx/), with a
+[static colophon](https://fuzzycloud.github.io/daisydx/colophon/).
 
 ## Choose your platform
 
@@ -131,9 +133,18 @@ tables, behavior notes, keyboard focus, and reduced-motion handling. The static
 colophon is readable without JavaScript. Example illustrations are original,
 local SVGs; no third-party image service or font CDN is required.
 
-For production, build CSS and run `rtk dx build --web --release` in `demo/`.
-Serve `target/dx/daisydx-demo/release/web/public/` over HTTP. Hosting, canonical
-metadata, publication, and deployment are deliberately not configured.
+For the production Pages build, run `rtk npm run build:docs` at the workspace
+root. It builds CSS, runs DX with `--base-path daisydx`, and verifies/finalizes
+`target/dx/daisydx-demo/release/web/public/`. The output includes canonical
+metadata, a stable `/colophon/` page, third-party notices, a sitemap, and
+`.nojekyll`. To preview that production output, mount it at `/daisydx/` on an
+HTTP server. Ordinary `dx serve --web` development keeps its default root path.
+
+Like TailYew, GitHub Actions uploads the tested site artifact and deploys it in
+a separate Pages job. Deployment runs on `main` after both library validation
+and the web build pass. Pull requests validate the same production build
+without publishing. The workflow also supports manual dispatch. GitHub Pages
+must use the **GitHub Actions** publishing source, not a generated-output branch.
 
 The optional WASM-only web-sys/Location dependency in the demo works around
 Dioxus 0.7.10's minimal-feature history build. It stays outside the library.
@@ -170,8 +181,9 @@ Rust tests cover native form semantics, safe numeric bounds, Gregorian date
 logic, keyboard destinations, bounded pagination, accessibility relationships,
 and closed drawer overlays. Documentation checks verify all 68 families,
 source-derived props/parts, compiled examples, variant CSS, routes, and credits.
-The web build compiles every example. CI performs Rust checks and a production
-web build; device SDK testing remains separately tracked.
+The web build compiles every example. CI performs Rust checks, builds the
+production docs, and deploys passing `main` builds to GitHub Pages; device SDK
+testing remains separately tracked.
 
 ## Behavior boundaries
 

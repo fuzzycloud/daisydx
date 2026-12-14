@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 description = "Interactive documentation and component catalog for DaisyDx"
 repository.workspace = true
+homepage.workspace = true
 documentation.workspace = true
 readme.workspace = true
 publish = false

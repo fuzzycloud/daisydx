@@ -1,10 +1,27 @@
-name: Checks
-on: [push, pull_request]
+name: Build, test, and deploy
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   library:
+    name: Validate component library
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - uses: dtolnay/rust-toolchain@stable
         with:
           components: rustfmt, clippy
@@ -14,20 +31,50 @@ jobs:
       - run: cargo clippy -p daisydx --all-features --all-targets --locked -- -D warnings
       - run: cargo doc -p daisydx --all-features --no-deps --locked
   web:
+    name: Build documentation for Pages
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: wasm32-unknown-unknown
           components: rustfmt
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: cargo install dioxus-cli --version 0.7.10 --locked
       - run: npm run css
       - run: npm run check:docs
-      - run: cargo install dioxus-cli --version 0.7.10 --locked
-      - run: dx build --web --release --package daisydx-demo
-        working-directory: demo
+      - run: npm run build:docs
+      - name: Upload tested documentation
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: target/dx/daisydx-demo/release/web/public/
+
+  deploy:
+    name: Deploy GitHub Pages
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: [library, web]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v6
+      - name: Deploy tested documentation
+        id: deployment
+        uses: actions/deploy-pages@v5
