@@ -107,20 +107,19 @@ release task.
 ## Documentation and local development
 
 Use Rust stable, Node.js 22+, `wasm32-unknown-unknown`, and Dioxus CLI **0.7.10**.
-The lockfiles pin dependencies. RTK prefixes below follow this workspace's
-command conventions; RTK is not a dependency of the library or generator.
+The lockfiles pin dependencies.
 
 ```sh
-rtk npm ci
-rtk npm run generate
-rtk npm run css
-rtk cargo install dioxus-cli --version 0.7.10 --locked
+npm ci
+npm run generate
+npm run css
+cargo install dioxus-cli --version 0.7.10 --locked
 cd demo
-rtk dx serve --web
+dx serve --web
 ```
 
-Run `rtk npm run css:watch` in another terminal for style changes. From `demo/`,
-use `rtk dx serve --desktop`, `rtk dx serve --android`, or `rtk dx serve --ios`
+Run `npm run css:watch` in another terminal for style changes. From `demo/`,
+use `dx serve --desktop`, `dx serve --android`, or `dx serve --ios`
 with the corresponding SDK and device/simulator.
 Android packaging requires a full JDK; this workspace was validated with JDK 21.
 Set `JAVA_HOME` to that JDK rather than a runtime-only Java installation.
@@ -133,7 +132,7 @@ tables, behavior notes, keyboard focus, and reduced-motion handling. The static
 colophon is readable without JavaScript. Example illustrations are original,
 local SVGs; no third-party image service or font CDN is required.
 
-For the production Pages build, run `rtk npm run build:docs` at the workspace
+For the production Pages build, run `npm run build:docs` at the workspace
 root. It builds CSS, runs DX with `--base-path daisydx`, and verifies/finalizes
 `target/dx/daisydx-demo/release/web/public/`. The output includes canonical
 metadata, a stable `/colophon/` page, third-party notices, a sitemap, and
@@ -168,13 +167,13 @@ the component API for every utility.
 ## Checks
 
 ```sh
-rtk cargo fmt --all --check
-rtk cargo test -p daisydx --no-default-features --locked
-rtk cargo test -p daisydx --all-features --locked
-rtk cargo clippy -p daisydx --all-features --all-targets --locked -- -D warnings
-rtk cargo doc -p daisydx --all-features --no-deps --locked
-rtk npm run css
-rtk npm run check:docs
+cargo fmt --all --check
+cargo test -p daisydx --no-default-features --locked
+cargo test -p daisydx --all-features --locked
+cargo clippy -p daisydx --all-features --all-targets --locked -- -D warnings
+cargo doc -p daisydx --all-features --no-deps --locked
+npm run css
+npm run check:docs
 ```
 
 Rust tests cover native form semantics, safe numeric bounds, Gregorian date

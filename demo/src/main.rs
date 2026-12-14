@@ -221,7 +221,7 @@ fn GettingStarted() -> Element {
             p { "Buttons default to type=button. Form controls participate through native names and values. Omit controlled state props when the browser should own state; pair supplied values with an event handler when your signal owns them." }
             p { "Use visible labels, stable unique IDs, descriptive links, and meaningful error messages. The component pages explain where your app owns focus, timing, queueing, or validation." }
             h2 { "Run this documentation locally" }
-            CodeBlock { source: "rtk npm ci\nrtk npm run generate\nrtk npm run css\ncd demo\nrtk dx serve --web".to_string() }
+            CodeBlock { source: "npm ci\nnpm run generate\nnpm run css\ncd demo\ndx serve --web".to_string() }
             p { "Use Rust stable, the wasm32-unknown-unknown target, Node.js 22+, and Dioxus CLI 0.7.10. Static web links use hash history, so direct component links and reload work without server rewrites." }
         }
     }
@@ -325,7 +325,7 @@ fn Platforms() -> Element {
             p { "Debug and production web builds pass the complete 68-page Chromium sweep. A Linux desktop bundle builds and passes a startup smoke check. An Android x86_64 debug APK builds and runs on an API 36.1 emulator, with rendering, touch theme switching, and catalog navigation checked. Full desktop/mobile interaction suites, physical devices, other desktop operating systems, and iOS still need validation. No full platform parity claim is made." }
             p { "DaisyUI is an HTML/CSS library. GPU-native and terminal renderers need different primitives. Popover-based navigation requires Popover API support; modal surfaces require HTMLDialogElement.showModal. Older WebViews need feature checks or simpler UI alternatives." }
             h2 { "Run another platform" }
-            CodeBlock { source: "cd demo\nrtk dx serve --desktop\n# Or, with the appropriate SDK/device:\nrtk dx serve --android\nrtk dx serve --ios".to_string() }
+            CodeBlock { source: "cd demo\ndx serve --desktop\n# Or, with the appropriate SDK/device:\ndx serve --android\ndx serve --ios".to_string() }
             p { "Your renderer installs its operating-system dependencies and SDKs. DaisyDx does not install alternate renderers or SDKs. Generate and bundle your CSS for every platform." }
             h2 { "Preview status" }
             p { "The catalog covers all 68 DaisyUI 5.8.3 families at the documented API level. Some families are composition primitives where your app owns behavior. The source and CI workflow are on GitHub, and documentation deployment is managed by GitHub Pages. Release licensing, final ownership, and crate publication remain pending." }
